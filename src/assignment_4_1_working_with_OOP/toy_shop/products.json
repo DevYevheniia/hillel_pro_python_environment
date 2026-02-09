@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": "prod_1",
+      "name": "Totoro",
+      "category": "toy",
+      "price": "3680.45",
+      "quantity_in_stock": 10
+    },
+    {
+      "id": "prod_2",
+      "name": "Lego Star Wars",
+      "category": "construction set",
+      "price": "3359.34",
+      "quantity_in_stock": 8
+    },
+    {
+      "id": "prod_3",
+      "name": "Wooden Puzzle",
+      "category": "toy",
+      "price": "279.15",
+      "quantity_in_stock": 15
+    }
+  ]
+}
