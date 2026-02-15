@@ -1,0 +1,14 @@
+{
+  "customers": [
+    {
+      "customer_id": "cust_1",
+      "name": "Yennefer",
+      "email": "yennefer_of_vengerberg@example.com"
+    },
+    {
+      "customer_id": "cust_2",
+      "name": "Geralt",
+      "email": "geralt_of_rivia@example.com"
+    }
+  ]
+}
