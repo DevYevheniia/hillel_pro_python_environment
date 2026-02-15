@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Головна - Кулінарна книга{% endblock %}
+
+{% block content %}
+<div class="hero glass">
+    <h1>🍳 Ласкаво просимо до Кулінарної Книги</h1>
+    <p class="hero-subtitle">
+        Колекція смачних та простих рецептів для щоденного приготування
+    </p>
+    <p class="hero-description">
+        Тут ти знайдеш перевірені рецепти страв на будь-який смак.
+        Від швидких сніданків до святкових десертів — все просто і зрозуміло!
+    </p>
+    <a href="{{ url_for('gallery') }}" class="btn-primary">Переглянути рецепти 👉</a>
+</div>
+
+<div class="features">
+    <div class="feature-card glass">
+        <div class="feature-icon">⚡</div>
+        <h3>Швидко</h3>
+        <p>Рецепти, які не займають багато часу</p>
+    </div>
+
+    <div class="feature-card glass">
+        <div class="feature-icon">😋</div>
+        <h3>Смачно</h3>
+        <p>Перевірені страви, які сподобаються всім</p>
+    </div>
+
+    <div class="feature-card glass">
+        <div class="feature-icon">📝</div>
+        <h3>Просто</h3>
+        <p>Зрозумілі інструкції крок за кроком</p>
+    </div>
+</div>
+{% endblock %}

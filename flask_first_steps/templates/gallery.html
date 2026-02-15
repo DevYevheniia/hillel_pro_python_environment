@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Галерея рецептів{% endblock %}
+
+{% block content %}
+<div class="gallery-header">
+    <h1>🍽️ Галерея Рецептів</h1>
+    <p>Обирай страву та готуй з задоволенням!</p>
+</div>
+
+<div class="recipes-grid">
+    {% for recipe in recipes %}
+        <!-- Додаємо посилання на детальну сторінку -->
+        <a href="{{ url_for('recipe_detail', recipe_id=recipe.id) }}" class="recipe-card-link">
+            <div class="recipe-card glass">
+                <!-- Фото рецепту -->
+                <div class="recipe-image-container">
+                    <img src="{{ url_for('static', filename='images/' + recipe.image) }}"
+                         alt="{{ recipe.title }}"
+                         class="recipe-image">
+                    <div class="recipe-time">⏰ {{ recipe.time }} хв</div>
+                </div>
+
+                <!-- Інформація про рецепт -->
+                <div class="recipe-info">
+                    <h3>{{ recipe.title }}</h3>
+                    <p class="recipe-description">{{ recipe.description }}</p>
+
+                    <div class="recipe-ingredients-preview">
+                        <strong>Інгредієнти:</strong>
+                        <!-- Показуємо перші 80 символів -->
+                        <p>{{ recipe.ingredients[:80] }}{% if recipe.ingredients|length > 80 %}...{% endif %}</p>
+                    </div>
+
+                    <!-- Кнопка для переходу -->
+                    <div class="recipe-view-button">
+                        Детальніше →
+                    </div>
+                </div>
+            </div>
+        </a>
+    {% else %}
+        <!-- Цей блок потрібен, якщо recipes порожній -->
+        <div class="empty-state glass">
+            <h2>📭 Поки що немає рецептів</h2>
+            <p>Але скоро вони з'являться!</p>
+        </div>
+    {% endfor %}
+</div>
+{% endblock %}

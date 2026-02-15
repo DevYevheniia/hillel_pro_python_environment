@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}{{ recipe.title }} - Кулінарна книга{% endblock %}
+
+{% block content %}
+<!-- Шапка рецепту з фото -->
+<div class="recipe-header glass">
+    <div class="recipe-header-content">
+        <h1>{{ recipe.title }}</h1>
+        <p class="recipe-header-description">{{ recipe.description }}</p>
+
+        <!-- Час приготування -->
+        <div class="recipe-meta">
+            <span class="recipe-meta-item">
+                ⏰ Час приготування: <strong>{{ recipe.time }} хвилин</strong>
+            </span>
+        </div>
+    </div>
+
+    <!-- Велике фото рецепту -->
+    <div class="recipe-header-image">
+        <img src="{{ url_for('static', filename='images/' + recipe.image) }}"
+             alt="{{ recipe.title }}">
+    </div>
+</div>
+
+<!-- Блок інгредієнтів -->
+<div class="recipe-section glass">
+    <h2>📋 Інгредієнти</h2>
+    <p class="recipe-ingredients-text">{{ recipe.ingredients }}</p>
+</div>
+
+<!-- Блок приготування -->
+<div class="recipe-section glass">
+    <h2>👨‍🍳 Приготування</h2>
+    <ol class="recipe-steps">
+        {% for step in recipe.preparation %}
+            <li>{{ step }}</li>
+        {% endfor %}
+    </ol>
+</div>
+
+<!-- Кнопка повернення -->
+<div class="recipe-back-button">
+    <a href="{{ url_for('gallery') }}" class="btn-primary">← Повернутись до галереї</a>
+</div>
+{% endblock %}

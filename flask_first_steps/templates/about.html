@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Про проект{% endblock %}
+
+{% block content %}
+<div class="about-container glass">
+    <h1>📖 Про проект</h1>
+
+    <section class="about-section">
+        <h2>Мета проекту</h2>
+        <p>
+            Цей сайт створено як навчальний проект для вивчення Flask —
+            фреймворку для веб-розробки на Python.
+        </p>
+    </section>
+
+    <section class="about-section">
+        <h2>Використані технології</h2>
+        <ul class="tech-list">
+            <li>🐍 <strong>Python 3</strong> — мова програмування</li>
+            <li>🌶️ <strong>Flask</strong> — веб-фреймворк</li>
+            <li>🎨 <strong>HTML/CSS</strong> — розмітка та стилізація</li>
+        </ul>
+    </section>
+
+    <div class="back-button">
+        <a href="{{ url_for('gallery') }}" class="btn-primary">← Повернутись до рецептів</a>
+    </div>
+</div>
+{% endblock %}

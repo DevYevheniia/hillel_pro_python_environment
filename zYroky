@@ -1,0 +1,46 @@
+<!--{% extends "base.html" %}-->
+
+<!--{% block title %}Головна{% endblock %}-->
+
+<!--{% block content %}-->
+<!--<h1>Ласкаво просимо на форум</h1>-->
+<!--<h2>Останні пости</h2>-->
+<!--{% for post in post %}-->
+<!--    <div class="post">-->
+<!--        <h3>{{ post.title }}</h3>-->
+<!--        <p><small>Автор: {{ post.autor.username }} | {{ post.date_posted }}</small></p>-->
+<!--        <p>{{ post.content[:200]}}{% if post.content|lenght > 200 %} ... {% endif %}</p>-->
+<!--    </div>-->
+<!--{% else %}-->
+<!--    <p>Постів ще немає</p>-->
+<!--{% endfor %}-->
+<!--{% endblock %}-->
+
+
+<!--<!DOCTYPE html>-->
+<!--# Тут розмітка сторінки-->
+<!--<html lang="en">-->
+<!--    <head>-->
+<!--        <meta charset="UTF-8">-->
+<!--        <meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+<!--        <title>{% block title %}Flask App{% endblock %}</title>-->
+<!--        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">-->
+<!--    </head>-->
+<!--    <body>-->
+<!--        <nav>-->
+<!--            <a href="{{ url_for('index') }}">Головна</a>-->
+<!--            {% if current_user.is_authenticated %}-->
+<!--                <a href="{{ url_for('dashboard') }}">Кабінет</a>-->
+<!--                <a href="{{ url_for('create_post') }}">Створити пост</a>-->
+<!--                <a href="{{ url_for('logout') }}">Вийти</a>-->
+<!--            {% else %}-->
+<!--                <a href="{{ url_for('login') }}">Увійти</a>-->
+<!--                <a href="{{ url_for('register') }}">Зареєструватись</a>-->
+<!--            {% endif %}-->
+<!--        </nav>-->
+<!--        <div class="container">-->
+<!--            {% block content %}{% endblock %}-->
+<!--        </div>-->
+<!--    </body>-->
+<!--</html>>-->
+
